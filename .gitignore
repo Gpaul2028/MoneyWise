@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+node_modules/
+
+.env
+.env.*
+!.env.example
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Keep local exports and personal data out of the repository.
+*backup*.json

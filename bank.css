@@ -1,0 +1,355 @@
+.bank-stage{height:300px;min-height:300px;isolation:isolate;background:radial-gradient(ellipse at 50% 54%,#6c34301c,transparent 61%)}.bank-stage:after{content:"";position:absolute;inset:3% 7% 13%;z-index:-1;background-image:linear-gradient(#ffffff09 1px,transparent 1px),linear-gradient(90deg,#ffffff09 1px,transparent 1px);background-size:30px 30px;mask-image:radial-gradient(ellipse,#000,transparent 72%)}#bank-scene{position:absolute;inset:0;display:grid;place-items:center}.bank-art{display:block;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 13px 13px #0008);transform-origin:50% 84%;transition:filter .3s,transform .5s}.bank-art.tier-0 .bank-body>path:first-child{fill:url(#rustPaint);stroke:#a85d3d;stroke-width:5}.bank-art.tier-0 .bank-door{fill:#2b2425;stroke:#aa6948;stroke-width:5}.bank-art.tier-0 .vault-interior{fill:url(#vaultDepth);stroke:#8b5945;stroke-width:4}.rust-streak{fill:none;stroke:#d06e43;stroke-width:5;stroke-linecap:round;opacity:.62}.bolt{fill:#a9a7a0;stroke:#343137;stroke-width:2}.bank-art.tier-1 .bank-body>path:first-child{fill:url(#ironPaint);stroke:#bac3c1;stroke-width:5}.bank-art.tier-1 .bank-door{fill:#343b40;stroke:#b3bfbe;stroke-width:5}.bank-art.tier-1 .vault-interior{fill:url(#vaultDepth);stroke:#85989a;stroke-width:4}.bank-art.tier-2 .bank-body>path:first-child{fill:url(#polishedPaint);stroke:#e5c879;stroke-width:5}.bank-art.tier-2 .bank-door{fill:#233638;stroke:#d1b975;stroke-width:5}.bank-art.tier-2 .vault-interior{fill:url(#vaultDepth);stroke:#aac7b2;stroke-width:4}.bank-art.tier-3 .bank-body>path:first-child{fill:url(#premiumPaint);stroke:#f6f0dd;stroke-width:6}.bank-art.tier-3 .bank-door{fill:#d9ded7;stroke:#f9f4e7;stroke-width:6}.bank-art.tier-3 .vault-interior{fill:url(#vaultDepth);stroke:#ffe7a0;stroke-width:4}.bank-art.tier-3 .bank-inlay{fill:none;stroke:#79898a;stroke-width:2;opacity:.75}.dial-ring{fill:#bc9c56;stroke:#ffe7a4;stroke-width:4}.dial-center{fill:#293535;stroke:#f5e5b5;stroke-width:2}.dial-spoke{stroke:#fff0c7;stroke-width:3;stroke-linecap:round}.bank-art.tier-4 .marble-step{fill:url(#marblePaint);stroke:#fff0ce;stroke-width:3}.bank-art.tier-4 .temple-roof{fill:#d6b678;stroke:#fff0ce;stroke-width:4}.bank-art.tier-4 .marble-band{fill:#f0d9a4;stroke:#fff3d4;stroke-width:3}.bank-art.tier-4 .temple-opening{fill:#33261e;stroke:#f2d49a;stroke-width:4}.bank-art.tier-4 .vault-interior{fill:url(#vaultDepth);stroke:#f0cb72;stroke-width:3}.bank-art.tier-4 .pillar{fill:url(#marblePaint);stroke:#fff0d1;stroke-width:3}.bank-art.tier-4 .pillar-flute{fill:none;stroke:#8f7044;stroke-width:2;opacity:.66}.bank-art.tier-4 .marble-detail{stroke:#8e6d3b;stroke-width:3}.bank-stars{fill:none;stroke:#ffd17d;stroke-width:2;stroke-linecap:round;opacity:.68}.bank-stars circle{fill:#ffe4a4;stroke:none} 
+@media(max-width:740px){.bank-stage{height:260px;min-height:260px}.bank-stage-copy{top:7px}.stage-message{font-size:8px}}
+@media(prefers-reduced-motion:reduce){.bank-art,.bank-upgrade .bank-art{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+.bank-stage{overflow:hidden;border-radius:8px}.bank-art{animation:bankIdle 5s ease-in-out infinite;will-change:transform,filter}.bank-stage:hover .bank-art{filter:drop-shadow(0 16px 17px #0009) saturate(1.08)}@keyframes bankIdle{0%,100%{translate:0 0}50%{translate:0 -4px}}.bank-upgrade .bank-art{animation:bankUpgrade .82s cubic-bezier(.2,.8,.25,1)}.bank-stage:not(.tier-0){background-image:radial-gradient(ellipse at 50% 74%,#ffc86b12,transparent 60%)}.bank-stage.tier-4{background-image:radial-gradient(ellipse at 50% 72%,#ffd88224,transparent 68%)}.confetti-layer{position:absolute;inset:0;z-index:6;pointer-events:none;overflow:hidden}.confetti-piece{position:absolute;top:-14px;height:9px;width:5px;background:hsl(var(--hue),88%,67%);border-radius:2px;opacity:0;animation:confettiFall 1.8s cubic-bezier(.18,.65,.4,1) var(--delay) forwards;box-shadow:0 1px 4px #0005}@keyframes confettiFall{0%{opacity:0;transform:translate3d(0,-8px,0) rotate(0) scale(.6)}12%{opacity:1}80%{opacity:.95}100%{opacity:0;transform:translate3d(14px,var(--fall),0) rotate(var(--spin)) scale(.8)}}.bank-stage-copy{z-index:2}.bank-stage-copy .stage-rank{text-shadow:0 1px 8px #000a}.bank-stage-copy .stage-message{padding:3px 8px;border:1px solid #ffffff13;border-radius:20px;background:#0e0d10a8;backdrop-filter:blur(5px)}
+.pig-card{box-shadow:0 12px 35px #0002;transition:border-color .25s,box-shadow .25s}.pig-card:hover{border-color:#553739;box-shadow:0 15px 40px #0003}.hero-side>.goal-edit-card,.hero-side>.safe-card,.panel,.stat-card{transition:transform .18s,border-color .18s,box-shadow .18s}.hero-side>.goal-edit-card:hover,.hero-side>.safe-card:hover,.stat-card:hover{transform:translateY(-2px);border-color:#403b42}.button{transition:transform .16s,background .16s,border-color .16s,box-shadow .16s}.button:active{transform:translateY(1px) scale(.98)}.primary:hover,.save-button:hover{box-shadow:0 5px 18px #ff51482e}.progress-track{position:relative}.progress-fill{position:relative;overflow:hidden}.progress-fill:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 15%,#ffffff55 48%,transparent 80%);transform:translateX(-110%);animation:progressGlint 2.8s ease-in-out infinite}@keyframes progressGlint{0%,55%{transform:translateX(-110%)}100%{transform:translateX(110%)}}
+.dialog[open]{animation:dialogEnter .2s cubic-bezier(.2,.8,.25,1)}@keyframes dialogEnter{from{opacity:0;transform:translateY(9px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}.entry-type-help{margin:-3px 0 13px;padding:10px 11px;border-left:2px solid var(--red);border-radius:0 6px 6px 0;background:#ff51440d;color:#c3b9be;font-size:9px;line-height:1.55}.entry-amount-wrap{height:48px;display:flex;align-items:center;gap:7px;padding:0 12px;border:1px solid #39363d;border-radius:6px;background:#1b1a20;transition:border-color .15s,box-shadow .15s}.entry-amount-wrap:focus-within{border-color:#b64d47;box-shadow:0 0 0 3px #ff4b4215}.entry-amount-wrap>span{font:17px var(--mono);color:#c8a772}.entry-amount-wrap input#entry-amount{height:100%;border:0;background:transparent;padding:0;box-shadow:none;font:20px var(--mono);color:#fff;outline:0}.field small{font-size:8px;color:#8c8891;font-weight:400}.field select:disabled{opacity:.72;color:#c5b985}.dialog-actions .primary{min-width:135px}.form-error:not(:empty){padding:7px 9px;border-radius:5px;background:#ff4b4212}.toast.show{animation:toastPop .2s cubic-bezier(.2,.8,.25,1)}@keyframes toastPop{from{transform:translate(-50%,8px) scale(.96)}to{transform:translate(-50%,0) scale(1)}}.alert-card{transition:transform .16s,border-color .16s}.alert-card:hover{transform:translateX(2px);border-color:#47414a}
+@media(max-width:740px){.confetti-piece{height:7px;width:4px}.bank-stage-copy{max-width:82%;white-space:normal}.entry-amount-wrap{height:45px}}
+@media(prefers-reduced-motion:reduce){.confetti-piece,.bank-art,.bank-stage .bank-art,.dialog[open],.progress-fill:after,.toast.show{animation:none!important}.bank-art{translate:none!important}.pig-card,.hero-side>.goal-edit-card,.hero-side>.safe-card,.panel,.stat-card,.button,.alert-card{transition:none!important}}
+.classical-roof{fill:url(#ironPaint);stroke:#c8b88a;stroke-width:4;stroke-linejoin:round}.classical-band{fill:#b6a171;stroke:#f0dca5;stroke-width:2}.mini-pillars{fill:url(#ironPaint);stroke:#d9c995;stroke-width:2}.mini-pillars path.pillar-groove{fill:none;stroke:#d9d1ba;stroke-width:2;opacity:.72}.bank-art.tier-2 .classical-roof{fill:url(#polishedPaint);stroke:#e8d297}.bank-art.tier-2 .classical-band{fill:#c4a96e;stroke:#fae9b8}.bank-art.tier-2 .mini-pillars{fill:url(#polishedPaint);stroke:#efd88c;stroke-width:2.5}.bank-art.tier-3 .classical-roof{fill:url(#premiumPaint);stroke:#fff1ce;stroke-width:5}.bank-art.tier-3 .classical-band{fill:#ead5a5;stroke:#fff0ca;stroke-width:3}.bank-art.tier-3 .mini-pillars{fill:url(#premiumPaint);stroke:#fff0ca;stroke-width:3}.bank-art.tier-3 .mini-pillars.ornate path.pillar-groove{stroke:#9e8658;stroke-width:2.5;opacity:.8}.bank-art.tier-1 .dial-ring{fill:#bd9b59;stroke:#f0d99d}.bank-art.tier-1 .dial-center{fill:#20282a}.bank-art.tier-1 .dial-spoke{stroke:#fff0c7}
+
+/* Vault interiors and the brief deposit reward */
+.vault-interior{fill:url(#vaultDepth);stroke:#b7a06a;stroke-width:3;filter:brightness(.82)}.bank-art.tier-0 .vault-interior{stroke:#a85d3d}.bank-art.tier-1 .vault-interior{stroke:#9eacad}.bank-art.tier-2 .vault-interior{stroke:#dbc77f}.bank-art.tier-3 .vault-interior{stroke:#eee6cd}.bank-art.tier-4 .vault-interior{stroke:#f0cb72}.deposit-dollar{position:absolute;z-index:3;left:50%;top:22%;font:800 32px var(--mono);color:#b7ee8b;text-shadow:0 0 16px #a4f282aa;opacity:0;transform:translate(-50%,18px) scale(.65);pointer-events:none}.deposit-dollar.play{animation:dollarDeposit .95s cubic-bezier(.2,.75,.25,1) both}@keyframes dollarDeposit{0%{opacity:0;transform:translate(-50%,18px) scale(.65)}20%{opacity:1;transform:translate(-50%,0) scale(1.2)}48%{opacity:1;transform:translate(-50%,-5px) scale(1)}82%{opacity:.75;transform:translate(-50%,-32px) scale(.96)}100%{opacity:0;transform:translate(-50%,-55px) scale(.8)}}@media(prefers-reduced-motion:reduce){.deposit-dollar.play{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+.roman-vault-ring{fill:#48391f;stroke:#ffe4a4;stroke-width:4}.roman-vault-plate{fill:#24211d;stroke:#c49a4c;stroke-width:3}.roman-vault-hub{fill:#d8ba75;stroke:#fff0c8;stroke-width:2}.roman-vault-spokes{fill:none;stroke:#d7bc7e;stroke-width:3;stroke-linecap:round}
+
+.roman-frieze{fill:none;stroke:#87683b;stroke-width:3;opacity:.85}.pediment-medallion{fill:#8e6738;stroke:#f8e0a8;stroke-width:3}.bank-art.tier-4 .marble-band{fill:#f3dfb4}.bank-art.tier-4 .roman-vault-ring{fill:#6c5126;stroke:#ffe7ad;stroke-width:5}.bank-art.tier-4 .roman-vault-plate{fill:#30281f;stroke:#e1bd73;stroke-width:4}
+.bank-art .temple-roof{fill:url(#ironPaint);stroke:var(--finish-highlight);stroke-width:5;stroke-linejoin:round}.bank-art .marble-band{fill:url(#marblePaint);stroke:var(--finish-highlight);stroke-width:3}.bank-art .marble-step{fill:url(#marblePaint);stroke:var(--finish-highlight);stroke-width:3}.bank-art .temple-opening{fill:#211d1c;stroke:var(--finish-detail);stroke-width:4}.bank-art .vault-interior{fill:url(#vaultDepth);stroke:var(--finish-highlight);stroke-width:3}.bank-art .roman-vault-ring{fill:var(--finish-dark);stroke:var(--finish-highlight);stroke-width:5}.bank-art .roman-vault-plate{fill:#24211f;stroke:var(--finish-edge);stroke-width:4}.bank-art .roman-vault-hub{fill:var(--finish-highlight);stroke:#fff5d9;stroke-width:2}.bank-art .roman-vault-spokes{fill:none;stroke:var(--finish-highlight);stroke-width:3;stroke-linecap:round}.bank-art .pillar{fill:url(#marblePaint);stroke:var(--finish-highlight);stroke-width:3}.bank-art .pillar-flute{fill:none;stroke:var(--finish-detail);stroke-width:2;opacity:.9}.bank-art .roman-frieze,.bank-art .marble-detail{fill:none;stroke:var(--finish-detail);stroke-width:3;opacity:.9}.bank-art .pediment-medallion{fill:var(--finish-dark);stroke:var(--finish-highlight);stroke-width:3}.bank-art .grand-ornament,.bank-art .grand-step-inlay{fill:none;stroke:#fff0c8;stroke-width:3;stroke-linecap:round;opacity:.9}.bank-art.tier-0 .bank-finish{filter:saturate(.76) brightness(.82)}.bank-art.tier-1 .bank-finish{filter:saturate(.75)}.bank-art.tier-2 .bank-finish{filter:saturate(.9)}.bank-art.tier-3 .bank-finish{filter:brightness(1.06)}.bank-art.tier-4 .bank-finish{filter:drop-shadow(0 0 8px #ffd9843b)}
+.bank-art .bank-stars{stroke:var(--finish-highlight)}.bank-art .bank-stars circle{fill:var(--finish-highlight)}
+/* Distinct finishes and details for each vault level */
+.bank-stage.tier-0{background-image:radial-gradient(ellipse at 50% 68%,#b87a4b28,transparent 67%)}.bank-stage.tier-1{background-image:radial-gradient(ellipse at 50% 68%,#bfcbd526,transparent 67%)}.bank-stage.tier-2{background-image:radial-gradient(ellipse at 50% 68%,#d28b4826,transparent 67%)}.bank-stage.tier-3{background-image:radial-gradient(ellipse at 50% 68%,#d8e5e022,transparent 67%)}.bank-stage.tier-4{background-image:radial-gradient(ellipse at 50% 67%,#e0bc7130,transparent 70%)}
+.bank-art .pillar-capital{fill:url(#marblePaint);stroke:var(--finish-highlight);stroke-width:2}.bank-art .starter-door-frame{fill:#30231f;stroke:var(--finish-highlight);stroke-width:5}.bank-art .starter-keyplate{fill:var(--finish-highlight);stroke:#3f2925;stroke-width:3}.bank-art .silver-wing,.bank-art .silver-wing-cap{fill:url(#ironPaint);stroke:var(--finish-highlight);stroke-width:3}.bank-art .bronze-wing{fill:url(#marblePaint);stroke:var(--finish-highlight);stroke-width:3}.bank-art .bronze-cornice{fill:url(#ironPaint);stroke:var(--finish-highlight);stroke-width:3}.bank-art .second-step{fill:url(#marblePaint);stroke:var(--finish-highlight);stroke-width:3}.bank-art .silver-entablature{fill:url(#marblePaint);stroke:var(--finish-highlight);stroke-width:3}.bank-art .silver-inlay{fill:none;stroke:var(--finish-detail);stroke-width:3}.bank-art .grand-medallion{fill:url(#marblePaint);stroke:var(--finish-highlight);stroke-width:5}.bank-art .temple-emblem{fill:#fff0c8;stroke:#9c7540;stroke-width:2}/* Clean, tier-specific vault architecture */
+.bank-art .bank-plinth,.bank-art .bank-step{fill:url(#trimMetal);stroke:var(--finish-highlight);stroke-width:3}.bank-art .starter-shell{fill:url(#mainMetal);stroke:var(--finish-highlight);stroke-width:5;stroke-linejoin:round}.bank-art .starter-brow{fill:url(#trimMetal);stroke:var(--finish-highlight);stroke-width:2}.bank-art .vault-door-frame{fill:#202326;stroke:var(--finish-highlight);stroke-width:5}.bank-art .vault-door-face{fill:url(#vaultDepth);stroke:var(--finish-edge);stroke-width:3}.bank-art .door-rivet{fill:var(--finish-highlight);stroke:var(--finish-dark);stroke-width:1.5}.bank-art .vault-dial .dial-ring{fill:var(--finish-dark);stroke:var(--finish-highlight);stroke-width:5}.bank-art .vault-dial .dial-center{fill:#20272a;stroke:var(--finish-edge);stroke-width:3}.bank-art .vault-dial .dial-spoke{stroke:var(--finish-highlight);stroke-width:3;stroke-linecap:round}.bank-art .vault-dial .dial-hub{fill:var(--finish-highlight)}.bank-art .temple-roof{fill:url(#mainMetal);stroke:var(--finish-highlight);stroke-width:5;stroke-linejoin:round}.bank-art .temple-band{fill:url(#trimMetal);stroke:var(--finish-highlight);stroke-width:3}.bank-art .bank-body,.bank-art .side-vault-wing{fill:url(#mainMetal);stroke:var(--finish-highlight);stroke-width:3}.bank-art .pillar-shape{fill:url(#trimMetal);stroke:var(--finish-highlight);stroke-width:2.5;stroke-linejoin:round}.bank-art .pillar-flute{fill:none;stroke:var(--finish-detail);stroke-width:2;stroke-linecap:round}.bank-art .pediment-gem{fill:var(--finish-highlight);stroke:var(--finish-dark);stroke-width:3}.bank-art .pediment-relief{fill:url(#trimMetal);stroke:var(--finish-highlight);stroke-width:3}.bank-art .starter-vault{filter:drop-shadow(0 8px 7px #0005)}.bank-art.tier-0 .bank-finish{filter:saturate(.9) brightness(.97)}.bank-art.tier-1 .bank-finish{filter:saturate(.82) brightness(1.02)}.bank-art.tier-2 .bank-finish{filter:saturate(1.08)}.bank-art.tier-3 .bank-finish{filter:brightness(1.05)}.bank-art.tier-4 .bank-finish{filter:drop-shadow(0 8px 10px #d9bc7950)}
+.bank-stage:after{display:none}.bank-stage #bank-scene{inset:14px 0 4px}
+/* Sharper level progression: the central vault stays dominant as the colonnade grows. */
+.bank-art .gate-pier{fill:url(#mainMetal);stroke:var(--finish-highlight);stroke-width:3}
+.bank-art .grand-roof{fill:url(#mainMetal);stroke:var(--finish-highlight);stroke-width:6;stroke-linejoin:round}
+.bank-art .grand-entablature{fill:url(#trimMetal);stroke:var(--finish-highlight);stroke-width:4}
+.bank-art .grand-wing{fill:url(#mainMetal);stroke:var(--finish-highlight);stroke-width:4}
+.bank-art .grand-frieze{fill:url(#trimMetal);stroke:var(--finish-edge);stroke-width:3}
+.bank-art .grand-crown{fill:url(#trimMetal);stroke:var(--finish-highlight);stroke-width:3;stroke-linejoin:round}
+.bank-art.tier-1 .bank-finish{filter:drop-shadow(0 0 7px #d8e3e34a)}
+.bank-art.tier-3 .bank-finish{filter:drop-shadow(0 0 11px #e9f2e45e)}
+.bank-art.tier-4 .bank-finish{filter:drop-shadow(0 0 15px #e6c98278)}
+/* Open-air classical banks: stone colonnades with roofs resting on the columns. */
+.bank-art{filter:drop-shadow(0 9px 10px #0005)}
+.bank-art .temple-roof{stroke:var(--finish-detail);stroke-width:2.5}
+.bank-art .temple-band{stroke:var(--finish-detail);stroke-width:1.8}
+.bank-art .bank-step{stroke:var(--finish-detail);stroke-width:1.7}
+.bank-art .pillar-shape{fill:url(#mainMetal);stroke:var(--finish-detail);stroke-width:1.7;opacity:.97}
+.bank-art .pillar-flute{stroke:var(--finish-edge);stroke-width:1.2;opacity:.52}
+.bank-art .pediment-relief{fill:url(#trimMetal);stroke:var(--finish-detail);stroke-width:1.6;opacity:.82}
+.bank-art .pediment-gem{fill:var(--finish-edge);stroke:var(--finish-detail);stroke-width:1.5;opacity:.8}
+.bank-stage.tier-0{background-image:radial-gradient(ellipse at 50% 68%,#9c78522b,transparent 69%)}
+.bank-stage.tier-1{background-image:radial-gradient(ellipse at 50% 68%,#b5a98826,transparent 69%)}
+.bank-stage.tier-2{background-image:radial-gradient(ellipse at 50% 68%,#aa89552b,transparent 69%)}
+.bank-stage.tier-3{background-image:radial-gradient(ellipse at 50% 68%,#c1c0aa26,transparent 69%)}
+.bank-stage.tier-4{background-image:radial-gradient(ellipse at 50% 68%,#c6b18130,transparent 70%)}
+.bank-art .bank-portal{fill:url(#trimMetal);stroke:var(--finish-detail);stroke-width:3;stroke-linejoin:round}
+.bank-art .portal-recess{fill:url(#vaultDepth);stroke:var(--finish-edge);stroke-width:2}
+.bank-art .vault-door-frame{fill:url(#trimMetal);stroke:var(--finish-highlight);stroke-width:4}
+.bank-art .vault-door-face{fill:url(#mainMetal);stroke:var(--finish-detail);stroke-width:2.5}
+.bank-art .vault-dial .dial-ring{fill:url(#vaultDepth);stroke:var(--finish-highlight);stroke-width:4}
+.bank-art .vault-dial .dial-center{fill:var(--finish-dark);stroke:var(--finish-edge);stroke-width:2}
+.bank-art .vault-dial .dial-spoke{stroke:var(--finish-highlight);stroke-width:2.5}
+.bank-art .vault-dial .dial-hub,.bank-art .door-rivet{fill:var(--finish-highlight)}
+.bank-art .bank-portal{stroke-width:3;stroke-linejoin:miter}
+.bank-art .portal-recess{stroke-width:2;stroke-linejoin:miter}
+.bank-art .vault-door-frame,.bank-art .vault-door-face{rx:0}
+.bank-stage.tier-3 #bank-scene .bank-art{width:90%;height:90%}
+.bank-stage.tier-4 #bank-scene .bank-art{width:96%;height:96%;position:relative;top:-10px}
+.bank-art .dry-ground,.bank-art .dry-root{fill:none;stroke:#584b3e;stroke-width:3;stroke-linecap:round}
+.bank-art .dead-branch{fill:none;stroke:#80644a;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.bank-art .plant-bed,.bank-art .hedge-planter{fill:none;stroke:#514536;stroke-width:3;stroke-linecap:round}
+.bank-art .leaf-cluster,.bank-art .garden-hedge{fill:#547044;stroke:#354c37;stroke-width:2}
+.bank-art .garden-planter{fill:#806044;stroke:#c19a62;stroke-width:2}
+.bank-art .flower-stem{stroke:#66824a;stroke-width:2}
+.bank-art .flower-red{fill:#d56d57}.bank-art .flower-gold{fill:#e3c267}.bank-art .flower-pink{fill:#cb8292}
+.bank-art .trimmed-hedge{fill:#55734b;stroke:#344b34;stroke-width:2}
+.bank-art .hedge-cut{stroke:#78905b;stroke-width:2;opacity:.8}
+.bank-art .statue-base{fill:#a89572;stroke:#564b3b;stroke-width:1.5}
+.bank-art .statue-robe{fill:#c8b99b;stroke:#706248;stroke-width:1.5;stroke-linejoin:round}
+.bank-art .statue-head{fill:#d2c3a4;stroke:#706248;stroke-width:1.5}
+.bank-art .statue-helmet,.bank-art .statue-crest{fill:#b9904e;stroke:#6b542e;stroke-width:1.5}
+.bank-art .statue-shield{fill:#718276;stroke:#43564d;stroke-width:2}
+.bank-art .leaf-highlight{fill:#78905a;stroke:#40583c;stroke-width:1.5}
+.bank-art .shrub-stone-edge,.bank-art .planter-trim{fill:none;stroke:#d0ae72;stroke-width:2;stroke-linecap:round}
+.bank-art .flower-stem{fill:none;stroke:#66824a;stroke-width:2}
+.bank-art .hedge-flower{fill:#e1c36c;stroke:#857141;stroke-width:1.5}
+.bank-art .statue-spear{fill:none;stroke:#b59a65;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.bank-art .statue-crest{stroke-width:2}
+.bank-art .dead-twig-layer{fill:none;stroke:#604b3c;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:2 5;opacity:.85}
+.bank-art .shrub-back{fill:#334c36;stroke:#293d2d;stroke-width:2}
+.bank-art .berry{fill:#bd7651;stroke:#704b3c;stroke-width:1}
+.bank-art .garden-back-hedge{fill:#344b35;stroke:#293d2d;stroke-width:2}
+.bank-art .animal-topiary{fill:#456b45;stroke:#294a35;stroke-width:2.5;stroke-linejoin:round}
+.bank-art .topiary-ears{fill:none;stroke:#658b53;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.bank-art .topiary-eye{fill:#e6c876;stroke:#514c36;stroke-width:1}
+.bank-art .topiary-trim{fill:none;stroke:#8da760;stroke-width:2;stroke-dasharray:2 4}
+.bank-art .lion-topiary{fill:#527447;stroke:#304b35;stroke-width:2.5;stroke-linejoin:round}
+.bank-art .lion-mane{fill:#6c8a4b;stroke:#405c38;stroke-width:2}
+.bank-art .lion-face{fill:#b69a61;stroke:#635638;stroke-width:1.5}
+.bank-art .lion-ear{fill:#6c8a4b;stroke:#405c38;stroke-width:2;stroke-linejoin:round}
+.bank-art .lion-tail{fill:none;stroke:#55774a;stroke-width:5;stroke-linecap:round}
+.bank-art .dead-trunk{fill:none;stroke:#70563e;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round}
+.bank-art .dead-twigs{fill:none;stroke:#80664b;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.bank-art .dead-roots{fill:none;stroke:#594837;stroke-width:2.5;stroke-linecap:round}
+.bank-art .dry-seed{fill:#a18461;stroke:#594837;stroke-width:.8}
+
+.bank-art .bank-front-jewels{fill:none;stroke:var(--finish-highlight);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;opacity:.88}
+.bank-art .bank-front-jewels circle{fill:var(--finish-highlight);stroke:var(--finish-detail);stroke-width:1}
+.bank-art .lion-roar-mouth{fill:#34251f;stroke:#26392b;stroke-width:1.1;stroke-linejoin:round}
+.bank-art .lion-teeth{fill:none;stroke:#ead9a8;stroke-width:1.2;stroke-linecap:round}
+.bank-art .lion-brow{fill:none;stroke:#365439;stroke-width:1.4;stroke-linecap:round}
+.bank-art .lion-eye{fill:#f0d47d;stroke:#263b2b;stroke-width:.8}
+.bank-art .lion-leaf{fill:#8cab61;stroke:#405d39;stroke-width:1}
+
+
+.bank-art .lion-topiary .lion-face{fill:#88a85c;stroke:#405c38;stroke-width:1.2}
+.bank-art .topiary-leaf-lines{fill:none;stroke:#9ab76b;stroke-width:1.5;stroke-linecap:round;opacity:.86}
+.bank-art .lion-clip-detail{fill:none;stroke:#375338;stroke-width:2;stroke-linecap:round}
+.bank-art .roman-bed-trim{fill:none;stroke:#d4b66f;stroke-width:2;stroke-linecap:round}
+.bank-art .roman-ground-light{fill:#d5bd7b;stroke:#635334;stroke-width:.8}
+
+
+.bank-art{animation:none;will-change:auto;filter:drop-shadow(0 8px 9px #0006)}
+.bank-art .temple-roof{stroke-width:2;filter:drop-shadow(0 3px 2px #0003)}
+.bank-art .temple-band{stroke-width:1.4}
+.bank-art .pillar-shape{stroke-width:1.3;opacity:1}
+.bank-art .pillar-flute{stroke-width:.9;opacity:.42}
+.bank-art .vault-door-frame{stroke-width:3}
+.bank-art .bank-step{stroke-width:1.3}
+.bank-art .approach-stone{fill:#88785f;stroke:#d1bd91;stroke-width:1.2;stroke-linejoin:round;filter:drop-shadow(0 2px 1px #0005)}
+.bank-art .courtyard-gravel{fill:#a99b7d;stroke:#5d503e;stroke-width:.7}
+.bank-art .lion-bed{fill:#26372a;stroke:#9b8152;stroke-width:1.4}
+.bank-art .lion-bed-edge{fill:none;stroke:#d3b978;stroke-width:1.5;stroke-linecap:round}
+.bank-art .rearing-lion{stroke:#304b33;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.bank-art .lion-form{fill:#527447}
+.bank-art .lion-forelegs{fill:#688b4f}
+.bank-art .lion-mane{fill:#759653;stroke:#3f5c38;stroke-width:1.8}
+.bank-art .lion-profile{fill:#86a65c;stroke:#405c38;stroke-width:1.2}
+.bank-art .lion-roar-mouth{fill:#30231f;stroke:#283a2d;stroke-width:1}
+.bank-art .lion-teeth{fill:none;stroke:#f0e4bb;stroke-width:1;stroke-linecap:round}
+.bank-art .lion-eye{fill:#f2d47c;stroke:#293b2d;stroke-width:.75}
+.bank-art .lion-tail{fill:none;stroke:#55774a;stroke-width:3.5}
+.bank-art .lion-carved-lines{fill:none;stroke:#9db274;stroke-width:1.2;stroke-linecap:round;opacity:.8}
+.bank-art .lion-leaf{fill:#9ab56c;stroke:#405d39;stroke-width:.8}
+.bank-art .courtyard-stones{fill:#88785f;stroke:#d4bf91;stroke-width:1.2;stroke-linejoin:round;filter:drop-shadow(0 2px 1px #0004)}
+.bank-art .courtyard-stems{fill:none;stroke:#6e8852;stroke-width:1.4;stroke-linecap:round}
+.bank-art .courtyard-flower{fill:#e2c270;stroke:#927748;stroke-width:.7}
+.bank-art .courtyard-flower-alt{fill:#d98b79;stroke:#845d4d;stroke-width:.7}
+.bank-art .garden-brass-inlay{fill:none;stroke:#d3b978;stroke-width:1.4;stroke-linecap:round}
+
+
+.bank-art .courtyard-planter{fill:#354936;stroke:#9a8052;stroke-width:1.1}
+
+
+.bank-art.tier-1 .bank-finish,.bank-art.tier-3 .bank-finish,.bank-art.tier-4 .bank-finish{filter:none}
+.bank-art .bank-portal{filter:drop-shadow(0 2px 2px #0004)}
+
+
+.bank-art.tier-0 .front-courtyard{display:none}
+.bank-art.tier-4 .front-courtyard .approach-stone{display:none}
+.bank-art .formal-hedge-back{fill:#263e2d;stroke:#1d3325;stroke-width:1.5}
+.bank-art .formal-hedge-front{fill:#496c43;stroke:#304c32;stroke-width:1.3}
+.bank-art .hedge-leaf-texture{fill:none;stroke:#78945b;stroke-width:1.2;stroke-linecap:round;opacity:.72}
+.bank-art .hedge-leaf-light{fill:#9bb675;stroke:#506a3b;stroke-width:.6}
+.bank-art .garden-flower-white{fill:#e6dfc7;stroke:#81795f;stroke-width:.7}
+.bank-art .garden-bed-edge{fill:none;stroke:#d2b978;stroke-width:1.6;stroke-linecap:round}
+.bank-art .spear-shaft{fill:none;stroke:#e2c778;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 1px 1px #0008)}
+.bank-art .spear-tip{fill:#e4c675;stroke:#785b2f;stroke-width:1.2;stroke-linejoin:round}
+.bank-art.tier-4 .courtyard-stones{fill:#938064;stroke:#d9c89e;stroke-width:1.1}
+
+
+.bank-art .topiary-elephant{stroke:#304b33;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.bank-art .elephant-body{fill:#527447}
+.bank-art .elephant-head{fill:#63864a;stroke:#344e34;stroke-width:1.5}
+.bank-art .elephant-ear{fill:#759653;stroke:#3f5c38;stroke-width:1.6}
+.bank-art .elephant-trunk{fill:#5f8148;stroke:#304b33;stroke-width:1.6;stroke-linejoin:round}
+.bank-art .elephant-tusk{fill:#e5d8ad;stroke:#897b54;stroke-width:.8;stroke-linejoin:round}
+.bank-art .elephant-eye{fill:#e7ca78;stroke:#30432d;stroke-width:.75}
+.bank-art .elephant-tail{fill:none;stroke:#527447;stroke-width:2.8;stroke-linecap:round}
+.bank-art .elephant-leaf-lines{fill:none;stroke:#91ad65;stroke-width:1.1;stroke-linecap:round;opacity:.8}
+.bank-art .elephant-leaf{fill:#9ab56c;stroke:#405d39;stroke-width:.75}
+.bank-art .elephant-ground-detail{fill:none;stroke:#304b33;stroke-width:1.3;stroke-linecap:round}
+
+
+.bank-art .architecture-shadow{fill:#000;opacity:.28;filter:url(#architectureShadow)}
+.bank-art .modern-shell{fill:#293942;stroke:#90a4a7;stroke-width:2}
+.bank-art .modern-roof,.bank-art .modern-foundation{fill:#56666a;stroke:#bcc6c2;stroke-width:2}
+.bank-art .modern-glass{fill:url(#modernGlass);stroke:#d1d9d3;stroke-width:2}
+.bank-art .modern-mullions,.bank-art .modern-door-detail{fill:none;stroke:#b9c7c4;stroke-width:2}
+.bank-art .modern-door{fill:#26373e;stroke:#c5d0cb;stroke-width:2}
+.bank-art .modern-sign{fill:#1d292d;stroke:#9eafb0;stroke-width:1.2}
+.bank-art .modern-sign-main{font:700 8px Arial,sans-serif;letter-spacing:1.2px;fill:#e6e9e3}
+.bank-art .modern-sign-sub{font:500 5px Arial,sans-serif;letter-spacing:2px;fill:#c2c9c3}
+.bank-art .modern-entry{fill:none;stroke:#aebbbc;stroke-width:2}
+.bank-art .art-deco-bank{stroke-linejoin:round}
+.bank-art .deco-steps{fill:#4a3a2f;stroke:#9b815e;stroke-width:1.6}
+.bank-art .deco-wall{fill:#36302c;stroke:#d1ad68;stroke-width:2}
+.bank-art .deco-cornice{fill:url(#brassSurface);stroke:#efcf8d;stroke-width:1.5}
+.bank-art .deco-pier{fill:none;stroke:url(#brassSurface);stroke-width:7}
+.bank-art .deco-relief{fill:none;stroke:#d8b671;stroke-width:2}
+.bank-art .deco-entry-frame{fill:#60462d;stroke:#e4c37b;stroke-width:4}
+.bank-art .deco-door{fill:#272b2a;stroke:#bd964c;stroke-width:2}
+.bank-art .deco-door-lines,.bank-art .deco-inlay,.bank-art .deco-step-inlay{fill:none;stroke:#e3c47c;stroke-width:1.6}
+.bank-art .deco-handle{fill:#f2d68e;stroke:#795a31;stroke-width:1}
+.bank-art .deco-sunburst{fill:none;stroke:#c8a45e;stroke-width:2}
+.bank-art .beaux-podium{fill:url(#stoneSurface);stroke:#746955;stroke-width:1.7}
+.bank-art .beaux-wall{fill:#d2c7ae;stroke:#817865;stroke-width:2}
+.bank-art .beaux-cornice{fill:#e4dac3;stroke:#847a66;stroke-width:1.6}
+.bank-art .beaux-hall-opening,.bank-art .beaux-window-frame{fill:#746750;stroke:#f0e5cc;stroke-width:3}
+.bank-art .beaux-hall-glass,.bank-art .beaux-window-glass{fill:url(#modernGlass);stroke:#b6aa91;stroke-width:1.4}
+.bank-art .beaux-hall-lines{fill:none;stroke:#e5dcc8;stroke-width:1.5}
+.bank-art .beaux-keystone{fill:url(#brassSurface);stroke:#77664e;stroke-width:1.4}
+.bank-art .beaux-pilaster{fill:none;stroke:#a3957a;stroke-width:3}
+.bank-art .beaux-base-line,.bank-art .beaux-entry-threshold{fill:none;stroke:#7e735f;stroke-width:1.5}
+.bank-art .greek-podium{fill:url(#marbleSurface);stroke:#86775d;stroke-width:1.8}
+.bank-art .greek-pediment{fill:#ded2b5;stroke:#8e8067;stroke-width:2.2;stroke-linejoin:round}
+.bank-art .greek-entablature{fill:#c8b998;stroke:#8b7b61;stroke-width:1.7}
+.bank-art .greek-relief{fill:url(#brassSurface);stroke:#8e7143;stroke-width:1.2}
+.bank-art .greek-column,.bank-art .greek-capital,.bank-art .greek-base{fill:url(#marbleSurface);stroke:#8d8068;stroke-width:1.5}
+.bank-art .greek-door-frame{fill:#8d7650;stroke:#f0d48d;stroke-width:2}
+.bank-art .greek-door{fill:#354044;stroke:#cbb77f;stroke-width:1.5}
+.bank-art .greek-door-lines,.bank-art .greek-frieze-line{fill:none;stroke:#e6d6ae;stroke-width:1.4}
+.bank-art .greek-handle{fill:#e9cb7d;stroke:#645338;stroke-width:1}
+.bank-art .greek-threshold{fill:none;stroke:#806e4e;stroke-width:2}
+.bank-art .roman-podium{fill:url(#romanConcrete);stroke:#766d5d;stroke-width:2}
+.bank-art .roman-dome{fill:url(#romanConcrete);stroke:#716958;stroke-width:2.2}
+.bank-art .roman-coffer-rings,.bank-art .roman-coffer-ribs{fill:none;stroke:#776e5d;stroke-width:2;opacity:.78}
+.bank-art .roman-oculus-outer{fill:#75654a;stroke:#e4d2aa;stroke-width:3}
+.bank-art .roman-oculus{fill:#283034;stroke:#e6d5aa;stroke-width:1.5}
+.bank-art .roman-side-arches,.bank-art .roman-hall-arch{fill:#554b3c;stroke:#e1d4b8;stroke-width:3}
+.bank-art .roman-arch-glass,.bank-art .roman-hall-glass{fill:url(#modernGlass);stroke:#b4a27e;stroke-width:1.6}
+.bank-art .roman-hall-lines{fill:none;stroke:#e8ddc4;stroke-width:1.5}
+.bank-art .roman-column,.bank-art .roman-capital,.bank-art .roman-column-base{fill:url(#marbleSurface);stroke:#7f745f;stroke-width:1.7}
+.bank-art .roman-acanthus{fill:none;stroke:#9a8358;stroke-width:1.6}
+.bank-art .mosaic-floor{fill:#51483a;stroke:#d6c394;stroke-width:1.4}
+.bank-art .mosaic-grout,.bank-art .mosaic-grid{fill:none;stroke:#ae9b73;stroke-width:.8;opacity:.9}
+.bank-art .mosaic-tessera{fill:#d9bc73;stroke:#514733;stroke-width:1}
+
+
+.bank-art .modern-canopy{fill:#42555e;stroke:#d2dad4;stroke-width:1.5}
+.bank-art .modern-canopy-light{fill:none;stroke:#e9e8d8;stroke-width:2}
+.bank-art .modern-paving{fill:none;stroke:#9caaab;stroke-width:1;opacity:.7}
+.bank-art .modern-planter{fill:#596864;stroke:#aab5a9;stroke-width:1.2}
+.bank-art .modern-shrubs{fill:#647d65;stroke:#405448;stroke-width:1.4}
+.bank-art .modern-bike-rack{fill:none;stroke:#b5c3c2;stroke-width:2;stroke-linecap:round}
+.bank-art .modern-sign-glow{fill:none;stroke:#e4d8a8;stroke-width:3;filter:drop-shadow(0 0 3px #f7e6a0)}
+.bank-art .deco-handrail{fill:none;stroke:#d5ae61;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.bank-art .deco-uplight{fill:none;stroke:#f2d78b;stroke-width:4;filter:drop-shadow(0 0 5px #e2c476)}
+.bank-art .deco-planter{fill:#49392c;stroke:#c49a53;stroke-width:1.4}
+.bank-art .deco-hedge{fill:#466243;stroke:#293c2d;stroke-width:1.4}
+.bank-art .deco-relief-panel{fill:#4b3929;stroke:#e1bd71;stroke-width:2}
+.bank-art .deco-relief-detail{fill:none;stroke:#e6c77c;stroke-width:1.6}
+.bank-art .beaux-stairs{fill:url(#stoneSurface);stroke:#807560;stroke-width:1.4}
+.bank-art .beaux-balustrade{fill:none;stroke:#8d806a;stroke-width:2.2;stroke-linejoin:round}
+.bank-art .beaux-lamp-post{fill:none;stroke:#343435;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.bank-art .beaux-urn-base{fill:#87795f;stroke:#d0c3a7;stroke-width:1}
+.bank-art .beaux-urn{fill:url(#stoneSurface);stroke:#7b705c;stroke-width:1.2}
+.bank-art .beaux-topiary{fill:none;stroke:#52714b;stroke-width:2.3;stroke-linecap:round}
+.bank-art .beaux-fountain-plinth{fill:#84765d;stroke:#e0d3b6;stroke-width:1.2}
+.bank-art .beaux-fountain-basin{fill:#637d81;stroke:#d6c7a7;stroke-width:2}
+.bank-art .beaux-fountain-jet{fill:none;stroke:#b6d0ca;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.bank-art .greek-inscription{font:600 6px Georgia,serif;letter-spacing:1.4px;fill:#6c5635}
+.bank-art .greek-gravel-path,.bank-art .greek-garden-edge{fill:none;stroke:#c8b890;stroke-width:1.5;stroke-dasharray:2 3}
+.bank-art .greek-stairs-front{fill:url(#marbleSurface);stroke:#897b63;stroke-width:1.5}
+.bank-art .greek-flagpole{fill:none;stroke:#8c7956;stroke-width:2}
+.bank-art .greek-flag{fill:#9d3430;stroke:#ead49d;stroke-width:1}
+.bank-art .greek-lion-statue{fill:url(#stoneSurface);stroke:#716650;stroke-width:1.5}
+.bank-art .greek-lion-mane{fill:#c0b394;stroke:#716650;stroke-width:1.3}
+.bank-art .greek-lion-face{fill:#796d57;stroke:#514838;stroke-width:1}
+.bank-art .greek-lion-plinth{fill:none;stroke:#94856b;stroke-width:3}
+.bank-art .greek-garden-stone{fill:#b1a184;stroke:#82765f;stroke-width:.7}
+.bank-art .roman-piazza{fill:#b8aa8d;stroke:#726956;stroke-width:1}
+.bank-art .roman-paving-grid{fill:none;stroke:#85795f;stroke-width:.8;opacity:.9}
+.bank-art .roman-grand-stairs{fill:url(#marbleSurface);stroke:#877a62;stroke-width:1.5}
+.bank-art .roman-fountain-basin{fill:#94886f;stroke:#dfd0a8;stroke-width:1.5}
+.bank-art .roman-fountain-water{fill:#819da0;stroke:#e3d5b5;stroke-width:1.5}
+.bank-art .roman-obelisk{fill:url(#brassSurface);stroke:#655336;stroke-width:1.2;stroke-linejoin:round}
+.bank-art .obelisk-inlay{fill:none;stroke:#f0d68d;stroke-width:1}
+.bank-art .roman-statue-pedestal{fill:#756d5d;stroke:#d3c7ad;stroke-width:1}
+.bank-art .roman-statue{fill:#d0c3a7;stroke:#766b57;stroke-width:1.1}
+.bank-art .roman-statue-head{fill:#d0c3a7;stroke:#766b57;stroke-width:1}
+.bank-art .roman-torch-post{fill:none;stroke:#624b2e;stroke-width:3;stroke-linecap:round}
+.bank-art .roman-torch-flame{fill:#db963e;stroke:#f3d391;stroke-width:1.2;filter:drop-shadow(0 0 3px #f0bd66)}
+.bank-art .roman-cypress{fill:#344c3a;stroke:#26372b;stroke-width:1.5}
+.bank-art .roman-piazza-border{fill:none;stroke:#dfd0a8;stroke-width:1.4}
+
+
+.bank-art .deco-door{fill:url(#brassSurface);stroke:#684d2e;stroke-width:2}
+.bank-art .deco-door-lines{stroke:#71552e;stroke-width:1.5}
+.bank-art .greek-door{fill:url(#brassSurface);stroke:#735934;stroke-width:1.6}
+.bank-art .greek-door-lines{stroke:#725b35;stroke-width:1.3}
+
+
+.bank-stage #bank-scene .bank-art{width:82%!important;height:82%!important;top:0!important}
+.bank-art .greek-column{fill:none;stroke:url(#marbleSurface);stroke-width:14;stroke-linecap:butt}
+
+
+.bank-art .modern-sign{filter:drop-shadow(0 0 4px #d7ddb9)}
+.bank-art .modern-sign-glow{display:none}
+.bank-art .modern-canopy{fill:#394b52;stroke:#b9c8c7;stroke-width:1.5;filter:drop-shadow(0 2px 2px #0006)}
+.bank-art .modern-canopy-light{fill:none;stroke:#d9e1db;stroke-width:1.4;stroke-linejoin:round}
+.bank-art .greek-column-flute{fill:none;stroke:#887a61;stroke-width:1;opacity:.82}
+.bank-art .roman-column{fill:none;stroke:url(#marbleSurface);stroke-width:18;stroke-linecap:butt}
+.bank-art .roman-column-flute{fill:none;stroke:#93866d;stroke-width:1.1;opacity:.8}
+.bank-progress-block.goal-complete .saved-readout,.bank-progress-block.goal-complete .progress-track,.bank-progress-block.goal-complete .goal-meta{display:none}
+.goal-reward-button{width:100%;min-height:48px;margin-top:5px;border-color:#73562d;background:linear-gradient(110deg,#39291c,#5b4020 48%,#30231c);color:#ffe2a0;letter-spacing:.04em;box-shadow:inset 0 1px #ffe7ad2b,0 0 22px #e8ad4820}
+.goal-reward-button[hidden]{display:none}
+.goal-reward-button:hover{border-color:#dfb85e;background:linear-gradient(110deg,#51371d,#785221 48%,#49321c);box-shadow:0 0 24px #ffce6a45}
+.goal-reward-button:disabled{cursor:wait;opacity:.8}
+.treasury-interior{fill:#20150c;stroke:#f3ce78;stroke-width:2}
+.treasury-gold{fill:#ffd35e;stroke:#fff0ae;stroke-width:2;opacity:0;filter:drop-shadow(0 0 5px #ffbd38)}
+.treasury-gold ellipse{fill:#d68b17;stroke:#ffe7a0;stroke-width:2}
+.treasury-gold circle{fill:#ffc83d}
+.treasury-gold path{fill:#ffe08a}
+.roman-vault-door-leaf{fill:url(#brassSurface);stroke:#f0d18a;stroke-width:2;transition:transform .95s cubic-bezier(.2,.75,.2,1)}
+.roman-vault-door-leaf{transform-box:fill-box;transform-style:preserve-3d}
+.roman-vault-door-leaf.door-left{transform-origin:right center}
+.roman-vault-door-leaf.door-right{transform-origin:left center}
+.roman-vault-door-leaf.door-left path,.roman-vault-door-leaf.door-right path{fill:url(#brassSurface);stroke:#f0d18a;stroke-width:2}
+.goal-reveal .roman-vault-door-leaf.door-left{transform:translateX(-46px) rotateY(-18deg)}
+.goal-reveal .roman-vault-door-leaf.door-right{transform:translateX(46px) rotateY(18deg)}
+.goal-reveal .roman-hall-lines{opacity:0}
+.goal-reveal .treasury-gold{opacity:1;filter:drop-shadow(0 0 12px #ffcf58);animation:treasuryGlow 1.05s ease-in-out infinite alternate}
+@keyframes treasuryGlow{from{opacity:.72;filter:drop-shadow(0 0 8px #ffbd38)}to{opacity:1;filter:drop-shadow(0 0 19px #ffe58a)}}
+.goal-dark-overlay{position:fixed;inset:0;z-index:30;background:rgba(0,0,0,.82);pointer-events:none}
+.goal-dark-overlay[hidden]{display:none}
+.bank-celebration-open .bank-stage{position:relative;z-index:31;filter:brightness(.34)}
+.bank-celebration-open .bank-stage .treasury-gold{filter:brightness(3.5) drop-shadow(0 0 18px #ffc83d);}
+.goal-celebration{position:fixed;z-index:32;top:50%;left:50%;width:min(420px,calc(100vw - 32px));padding:20px 24px 18px;transform:translate(-50%,-50%);border:1px solid #d3ad60;border-radius:10px;background:linear-gradient(145deg,#302319f5,#171519f7);box-shadow:0 16px 65px #000a,0 0 28px #ffd56b30;text-align:center;color:#fff0ce;pointer-events:auto}
+.goal-celebration[hidden]{display:none}
+.goal-celebration.celebrate{animation:celebrationPop .42s cubic-bezier(.18,.85,.25,1.15) both}
+.goal-celebration h2{margin:5px 18px 7px;font-size:clamp(16px,3vw,22px);line-height:1.3;letter-spacing:.07em;color:#ffe2a0;text-shadow:0 0 7px #ffda83,0 0 22px #ffb52d99}
+.goal-celebration p{margin:0;color:#d5c7ae;font-size:12px;line-height:1.55}
+.goal-celebration-sparkle{display:inline-grid;place-items:center;width:30px;height:30px;border:1px solid #c79c4e;border-radius:50%;color:#ffe6a7;background:#85602d55}
+.goal-celebration-close{position:absolute;top:7px;right:9px;width:28px;height:28px;border:0;background:transparent;color:#e4d7bd;font-size:22px;cursor:pointer}
+.goal-celebration-close:hover{color:#fff}
+@keyframes celebrationPop{from{opacity:0;translate:0 -10px scale(.94)}to{opacity:1;translate:0 0 scale(1)}}
+@media(prefers-reduced-motion:reduce){.roman-vault-door-leaf{transition:none!important}.goal-reveal .treasury-gold{animation:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.goal-celebration.celebrate{animation:none}}
+.goal-manager-card{position:relative;isolation:isolate;overflow:hidden;width:100%;min-height:190px;margin:25px 0 12px;padding:30px 35px;display:grid;grid-template-columns:66px 1fr auto;align-items:center;gap:22px;text-align:left;border:1px solid #343039;border-radius:16px;background:linear-gradient(115deg,#17161b 0%,#1c191e 52%,#17161b 100%);color:#f2eff2;box-shadow:0 20px 58px #0005,0 0 42px #d84b4210;cursor:pointer;transition:transform .2s,border-color .2s,box-shadow .2s}
+.goal-manager-card:before{content:"";position:absolute;z-index:-1;width:260px;height:260px;right:8%;top:50%;transform:translateY(-50%);border:1px solid #d4ad6720;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 24px,#d4ad6711 25px 26px,transparent 27px 43px);box-shadow:0 0 70px #c5873510}
+.goal-manager-card:after{display:none}
+.goal-manager-card:hover{transform:translateY(-3px);border-color:#66504a;box-shadow:0 24px 64px #0007,0 0 38px #d84b4220}
+.goal-manager-card:focus-visible{outline:2px solid #d7ad69;outline-offset:3px}
+.goal-manager-icon{width:62px;height:62px;display:grid;place-items:center;border:1px solid #604539;border-radius:15px;background:linear-gradient(145deg,#382329,#262127);color:#f3c978;font-size:34px;box-shadow:inset 0 1px #ffe3b522,0 6px 20px #0004}
+.goal-manager-copy{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.goal-manager-copy .eyebrow{color:#d6ad72;font-size:9px;letter-spacing:2.3px}
+.goal-manager-copy strong{font-size:clamp(20px,2.3vw,27px);letter-spacing:-.7px}
+.goal-manager-copy small{color:#aaa5af;font-size:12px}
+.goal-manager-cta{margin-top:7px;padding:10px 14px;border:1px solid #493b34;border-radius:7px;background:#211d1e;color:#f1cf8b;font-size:11px;font-weight:700}
+.goal-manager-arrow{width:40px;height:40px;display:grid;place-items:center;padding:0;line-height:1;font-family:Arial,sans-serif;border:1px solid #39343d;border-radius:50%;background:#1a191e;color:#d9c18f;font-size:22px;transition:background .2s,border-color .2s}
+.goal-manager-card:hover .goal-manager-arrow{border-color:#6b5542;background:#30251f}
+@media(max-width:600px){.goal-manager-card{width:100%;min-height:165px;padding:22px 19px;grid-template-columns:48px 1fr auto;gap:13px}.goal-manager-icon{width:47px;height:47px;border-radius:12px;font-size:28px}.goal-manager-copy{gap:6px}.goal-manager-copy small{font-size:10px;line-height:1.5}.goal-manager-arrow{width:33px;height:33px}.goal-manager-card:before{right:-25%;opacity:.8}}
+@media(prefers-reduced-motion:reduce){.goal-manager-card,.goal-manager-arrow{transition:none}}
+/* Keep the bank labels and SVG lettering crisp on narrow screens. */
+@media(max-width:720px){
+  .bank-stage-copy{position:absolute;left:50%;top:8px!important;transform:translateX(-50%);width:max-content;max-width:calc(100% - 20px);display:flex;flex-direction:column;align-items:center;gap:5px;white-space:normal;text-align:center}
+  .bank-stage-copy .stage-rank{font-size:9px!important;letter-spacing:1.3px;text-shadow:none}
+  .bank-stage-copy .stage-message{font-size:10px!important;line-height:1.35;padding:3px 8px;border:1px solid #ffffff13;border-radius:8px;background:#111014eF;backdrop-filter:none;max-width:100%}
+  .bank-stage .bank-art{animation:none!important;will-change:auto;translate:none!important}
+  .bank-art .modern-sign-main{font-size:10px;letter-spacing:.6px}
+}
+
